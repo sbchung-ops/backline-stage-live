@@ -12,8 +12,20 @@
   X-Robots-Tag: noindex, nofollow
   Cache-Control: no-store
 
-/assets/*
+/assets/fonts/*
   Cache-Control: public, max-age=31536000, immutable
+
+/assets/instagram-posts.json
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/youtube-videos.json
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/cms-content.json
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/cms-release.json
+  Cache-Control: public, max-age=0, must-revalidate
 
 /*.html
   Cache-Control: public, max-age=0, must-revalidate

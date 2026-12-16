@@ -1,0 +1,408 @@
+/* 문의 및 길찾기 */
+.visit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 26px;
+}
+.visit-actions .btn.hot .icon:last-child,
+.map-links .icon { width: 16px; height: 16px; }
+.visit-actions .btn.ghost { background: #0a0a0a80; }
+.visit-actions .btn.ghost:hover { background: var(--ink); color: var(--bg); }
+.contact-hours {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 18px;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.contact-hours span {
+  margin-inline: 12px;
+  padding-inline: 12px;
+  border-inline: 1px solid #ffffff50;
+  line-height: 1;
+}
+.location-address {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  font-size: clamp(17px, 1.45vw, 23px);
+  font-weight: 650;
+  letter-spacing: -.03em;
+}
+.location-address .icon, .location-address a:hover { color: var(--hot); }
+
+/* 문의 채널과 메시지 양식 */
+.inquiry-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(40px, 6vw, 88px);
+}
+.inquiry-grid .section-head {
+  flex-direction: row;
+  align-items: end;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+.visit-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font-size: 15px;
+  font-weight: 650;
+}
+.visit-link .icon { width: 16px; transform: rotate(90deg); }
+.visit-link:hover, .visit-link .icon, #visit .lead a { color: var(--hot); }
+.bigch { border-top: 1px solid var(--line); }
+.bigch a {
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr) auto;
+  align-items: center;
+  gap: clamp(14px, 1.6vw, 24px);
+  padding-block: clamp(20px, 2.2vw, 34px);
+  border-bottom: 1px solid var(--line);
+}
+.bigch a > .icon:first-child {
+  width: 46px;
+  height: 46px;
+  padding: 11px;
+  background: var(--line-soft);
+  border-radius: 50%;
+  transition: background-color .2s, color .2s;
+}
+.bigch a span { color: var(--ink-3); font-size: 15px; line-height: 1.45; }
+.bigch strong {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--ink);
+  font-size: clamp(20px, 1.6vw, 26px);
+  line-height: 1.25;
+  letter-spacing: -.035em;
+}
+.bigch a .icon:last-child { transition: transform .3s var(--ease); }
+.bigch a:is(.primary, :hover, :focus-visible) .icon:first-child { background-color: var(--hot); color: var(--bg); }
+.bigch a:is(.primary, :hover, :focus-visible) :is(strong, .icon:last-child) { color: var(--hot); }
+.bigch a:is(:hover, :focus-visible) .icon:last-child { transform: translate(3px,-3px); }
+#inquiry-template {
+  padding-left: clamp(40px, 6vw, 88px);
+  border-left: 1px solid var(--line-soft);
+  scroll-margin-top: 24px;
+}
+#inquiry-template > p { font-size: 16px; color: var(--ink-2); }
+#inquiry-template ol { margin-block: 18px 24px; counter-reset: inquiry; }
+#inquiry-template li {
+  position: relative;
+  padding: 10px 0 10px 40px;
+  font-size: 17px;
+  font-weight: 680;
+  line-height: 1.5;
+  counter-increment: inquiry;
+}
+#inquiry-template li::before {
+  content: counter(inquiry, decimal-leading-zero);
+  position: absolute;
+  top: 14px;
+  left: 0;
+  font: 600 13px/1.4 var(--mono);
+  color: var(--hot);
+}
+#inquiry-template li span { color: var(--ink-3); font-size: 15px; font-weight: 500; margin-left: .4em; }
+@media (min-width: 941px) {
+  #inquiry-template .template-chat { display: none; }
+}
+
+/* 클립보드 결과 및 직접 복사 */
+.copy-status {
+  position: fixed;
+  z-index: 400;
+  left: 50%;
+  bottom: calc(20px + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100% - 40px);
+  pointer-events: none;
+  background: var(--ink);
+  color: var(--bg);
+  font-weight: 700;
+  font-size: 15px;
+  text-align: center;
+  border-radius: 24px;
+  box-shadow: 0 6px 24px #0005;
+}
+.copy-status:not(:empty) { padding: 12px 24px; }
+.copy-dialog {
+  width: min(480px, calc(100% - 32px));
+  padding: clamp(20px, 4vw, 30px);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--bg-alt);
+  color: var(--ink);
+}
+.copy-dialog::backdrop { background-color: #000b; }
+.copy-dialog p { color: var(--ink-2); margin-top: 12px; }
+.copy-dialog textarea {
+  display: block;
+  width: 100%;
+  max-height: 40svh;
+  padding: 12px;
+  margin-block: 20px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font: 16px/1.5 var(--font);
+  resize: none;
+}
+.copy-dialog form { display: flex; justify-content: end; }
+
+/* 방문 안내 및 지도 */
+.addr-bar {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  gap: 20px;
+  border-block: 1px solid var(--line);
+  padding-block: 28px;
+}
+.ab-tag, .tv-tag {
+  display: block;
+  font: 700 13px/1.4 var(--mono), var(--font);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--hot);
+}
+.ab-tag { margin-bottom: 14px; }
+.addr-bar strong, .addr-bar a {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  font-size: clamp(19px, 1.5vw, 24px);
+  line-height: 1.35;
+  font-weight: 750;
+  letter-spacing: -.035em;
+}
+.addr-bar small, .addr-bar a[href^="mailto:"] {
+  display: block;
+  margin-top: 5px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -.01em;
+  color: var(--ink-2);
+}
+.addr-bar a:hover, .visit-details a:hover { color: var(--hot); text-decoration: underline; text-underline-offset: 4px; }
+.mini-map--location .mini-map__info {
+  gap: 12px;
+  padding: clamp(24px, 3vw, 44px);
+}
+.visit-details, .visit-details dd { margin: 0; }
+.visit-details { display: grid; padding-top: 14px; gap: 7px; }
+.visit-details div { display: grid; grid-template-columns: 80px minmax(0,1fr); font-size: 15px; }
+.visit-details dt, .mini-map--location .visit-rep { color: var(--ink-3); }
+.mini-map--location .visit-rep { font-size: 14px; }
+.mini-map--location .map-apps a, .mini-map--location .mini-map__open {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 44px;
+  border-radius: 30px;
+  padding-inline: 14px;
+}
+.mini-map--location .icon { width: 14px; height: 14px; }
+.map-note, .route-check, .route-guide {
+  color: var(--ink-2);
+  font-size: 15px;
+}
+.map-note {
+  margin-top: 24px;
+  border-left: 2px solid var(--hot);
+  padding-left: 12px;
+}
+.map-note a, #visit .lead a { text-decoration: underline; text-underline-offset: 4px; }
+.map-note a:hover { color: var(--hot); }
+.route-guide {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+.route-guide button {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  color: var(--hot);
+  font-weight: 700;
+}
+
+/* 보행 경로와 약도 */
+.map-card__legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 32px;
+  padding-block: 20px;
+}
+.route-window { overflow-x: auto; scrollbar-color: var(--hot) var(--bg-alt); }
+.sketch { display: block; width: 100%; height: auto; }
+.route-window .sketch { min-width: 950px; }
+.sketch text { font-family: var(--font); }
+.sketch rect:first-of-type { fill: #191919; }
+.sketch rect[fill="url(#routeGlow)"] { display: none; }
+.sketch [fill="#faff00"] { fill: var(--hot); }
+.sketch [stroke="#faff00"] { stroke: var(--hot); }
+@media (prefers-reduced-motion: no-preference) {
+  .sketch path[stroke-dasharray] { animation: walk-route 1.5s linear infinite; }
+}
+@keyframes walk-route { to { stroke-dashoffset: -27; } }
+.map-card__legend { font-size: 14px; color: var(--ink-2); }
+.map-card__legend span { display: flex; align-items: baseline; gap: 9px; }
+.map-card__legend i { flex: none; width: 9px; height: 9px; background: #aaa; }
+.map-card__legend .dot-y { background: var(--hot); }
+.map-card__legend .dot-r { background: #ff7373; }
+
+/* 교통·장비 반입 */
+.transit-v2, .loadin {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px clamp(26px, 4vw, 64px);
+}
+.loadin { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.transit-v2 article, .loadin article {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto auto 1fr auto;
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+}
+.tv-no {
+  grid-area: 1 / 2 / 3;
+  font: 400 clamp(44px, 4.4vw, 68px)/1 var(--display);
+  color: var(--ink-3);
+}
+.tv-name { margin-top: 8px; }
+.tv-name, .loadin h3 { font-size: 26px; line-height: 1.2; letter-spacing: -.04em; }
+.tv-name small { font-size: 14px; font-weight: 550; color: var(--ink-3); letter-spacing: 0; }
+.tv-desc, .loadin p {
+  margin-block: 18px;
+  color: var(--ink-2);
+  font-size: 16px;
+  line-height: 1.65;
+  grid-column: 1 / -1;
+}
+.transit-v2 ul, .loadin ul {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 8px;
+  padding-top: 20px;
+  border-top: 1px dashed var(--line);
+}
+.transit-v2 li, .loadin li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 15px;
+  color: var(--ink-2);
+}
+.transit-v2 li::before, .loadin li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  flex: none;
+  background: var(--hot);
+  transform: translateY(-2px);
+}
+.loadin article { grid-template: auto auto 1fr / minmax(0, 1fr); }
+.loadin ul { align-content: start; }
+
+/* 개인정보 처리방침 */
+.policy.wrap {
+  max-width: 1080px;
+  padding-block: calc(var(--header-overlay-h, 84px) + 54px) 80px;
+  line-height: 1.75;
+  color: var(--ink-2);
+}
+.policy :is(h1,h2,h3) { line-height: 1.28; color: var(--ink); letter-spacing: -.04em; }
+.policy h1 { margin-bottom: 24px; font-size: clamp(30px, 4vw, 52px); }
+.policy h2 { margin-block: 48px 16px; font-size: clamp(20px, 2vw, 26px); }
+.policy h3 { margin-top: 32px; }
+.policy p + p { margin-top: 8px; }
+.policy li { margin-left: 20px; list-style: square; }
+.policy table {
+  margin-block: 20px;
+  border-collapse: collapse;
+  width: 100%;
+  border-top: 2px solid var(--hot);
+  font-size: 15px;
+  line-height: 1.65;
+}
+.policy th, .policy td {
+  padding: 12px;
+  vertical-align: top;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.policy th { background: var(--bg-alt); color: var(--ink); }
+.policy td:first-child { min-width: 8em; font-weight: 700; }
+
+@media (max-width: 1080px) {
+  .route-guide { display: flex; }
+  .addr-bar { grid-template-columns: 1fr 1fr; }
+  .addr-bar > div:first-child { grid-column: 1 / -1; border-bottom: 1px solid var(--line); padding-bottom: 24px; }
+}
+@media (max-width: 940px) {
+  .inquiry-grid { grid-template-columns: 1fr; }
+  #inquiry-template { border-left: none; padding-left: 0; }
+  .transit-v2 { grid-template-columns: 1fr; }
+  .transit-v2 ul { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+}
+@media (max-width: 720px) {
+  .loadin, .addr-bar { grid-template-columns: 1fr; }
+  .ab-tag { margin-bottom: 8px; }
+  .addr-bar { padding-block: 22px; }
+  .policy table { display: block; overflow-x: auto; font-size: 14px; }
+  .policy td:not(:first-child) { min-width: 12em; }
+  .policy :is(td, th) { padding: 10px 8px; }
+}
+@media (max-width: 620px) {
+  :is(.page-contact,.page-location) .page-hero__inner > div { width: 100%; }
+  .visit-actions { display: grid; grid-template-columns: 1.12fr 1fr; gap: 8px; margin-top: 20px; }
+  .visit-actions .btn { padding-inline: 9px; gap: 7px; min-height: 48px; font-size: 14px; }
+  .visit-actions .btn.hot .icon:last-child { display: none; }
+  .map-links:not(:has(.copy-button:not([hidden]))) a:first-of-type { grid-column: 1/-1; }
+  .contact-hours { font-size: 12px; }
+  .contact-hours span { margin-inline: 8px; padding-inline: 8px; }
+  .page-location .jump-links { gap: 4px 14px; }
+  .page-location .jump-links a { gap: 4px; font-size: 13px; }
+  .page-location .jump-links .icon { width: 13px; }
+  .inquiry-grid .section-head { margin-bottom: 18px; }
+  .bigch a { gap: 12px; padding-block: 17px; }
+  .bigch a > .icon:first-child { width: 38px; height: 38px; padding: 9px; }
+  .bigch a span { font-size: 14px; }
+  .bigch strong { font-size: 19px; }
+  .bigch .icon:last-child { width: 17px; height: 17px; }
+  #inquiry-template > p { font-size: 15px; }
+  #inquiry-template li { padding-left: 32px; font-size: 16px; }
+  #inquiry-template li span { font-size: 14px; margin-left: 0; }
+  #inquiry-template .copy-button { width: 100%; }
+  .visit-details div { grid-template-columns: 68px minmax(0,1fr); font-size: 14px; }
+  .mini-map--location .mini-map__info { padding: 18px; }
+  .mini-map--location .map-apps a { padding-inline: 12px; font-size: 13px; }
+  .mini-map--location .map-apps .icon { display: none; }
+  .transit-v2 ul { display: grid; }
+  .map-card__legend { font-size: 13px; gap: 8px; }
+  .map-card__legend span { width: 100%; }
+  .route-guide { font-size: 13px; }
+  .map-note, .route-check { font-size: 14px; }
+  .copy-status { font-size: 14px; }
+}
+@media (max-width: 365px) {
+  .contact-hours { font-size: 11px; }
+  .contact-hours span { margin-inline: 6px; padding-inline: 6px; }
+  .visit-actions .btn { font-size: 13px; padding-inline: 5px; }
+  .visit-details div { grid-template-columns: 1fr; gap: 2px; }
+}

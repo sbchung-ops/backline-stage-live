@@ -4,14 +4,29 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex,nofollow" />
-    <title>관리자 | Backline Stage</title>
+    <meta name="theme-color" content="#0a0a0a" />
+    <title>사이트 관리 | Backline Stage</title>
+    <link rel="icon" href="../favicon.ico" />
+    <link rel="stylesheet" href="../assets/fonts/pretendard/pretendard-dynamic-subset.css" />
+    <link rel="stylesheet" href="../styles.css" />
+    <style>
+      body { min-height: 100svh; display: grid; align-items: center; background: linear-gradient(90deg,#080808f5,#080808aa),url("../assets/live-cover.webp") center/cover; }
+      main { padding: 48px var(--gutter); }
+      img { width: 104px; margin-bottom: 48px; }
+      h1 { font-size: clamp(40px,6vw,76px); line-height: 1.13; letter-spacing: -.055em; }
+      p { margin: 20px 0 32px; max-width: 32em; color: var(--ink-2); }
+      nav { display: flex; gap: 12px; flex-wrap: wrap; }
+    </style>
   </head>
   <body>
     <main>
-      <h1>Backline Stage 관리자</h1>
-      <p>콘텐츠 관리는 Sanity Studio에서 진행합니다.</p>
-      <p><a href="https://backline-stage.sanity.studio/">관리자 도구 열기</a></p>
-      <p><a href="/">홈페이지로 돌아가기</a></p>
+      <img src="../assets/brand/original-white/logo-white.png" alt="Backline Stage" />
+      <h1>사이트 관리</h1>
+      <p>공연 일정과 포스터, 공간 사진, 대관 요금은 Sanity Studio에서 편집할 수 있습니다.</p>
+      <nav>
+        <a class="btn hot" href="https://backline-stage.sanity.studio/">Sanity Studio 열기 ↗</a>
+        <a class="btn ghost" href="../index.html">홈페이지로 돌아가기</a>
+      </nav>
     </main>
   </body>
 </html>
