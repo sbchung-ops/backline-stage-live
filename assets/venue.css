@@ -178,9 +178,10 @@
   background: var(--ink-3);
 }
 #floor .section-head { align-items: center; flex-direction: row; flex-wrap: wrap; gap: 12px; }
-.floorplan a { display: block; cursor: zoom-in; }
+.floorplan > :is(a, button) { display: block; width: 100%; text-align: left; cursor: zoom-in; }
 .floorplan img { width: 100%; height: auto; border-radius: 8px; }
 .venue-plan {
+  display: block;
   position: relative;
   container-type: inline-size;
   background: radial-gradient(circle, #30312e 1px, transparent 1.2px) center / 22px 22px #111210;
@@ -209,6 +210,44 @@
 .venue-plan__labels { font-size: 44px; font-weight: 780; letter-spacing: -.03em; }
 .venue-plan__english { font: 650 23px var(--font); letter-spacing: .1em; fill: #bbbcb9; }
 .venue-plan__entry { fill: var(--hot); font-size: 34px; }
+.plan-viewer {
+  --room: calc(100dvh - 88px);
+  width: min(100vw - 32px, max(320px, var(--room) * 1424 / 1036));
+  max-width: none;
+  max-height: none;
+  background: var(--bg-alt);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.plan-viewer__bar {
+  display: flex;
+  align-items: center;
+  padding: 8px 10px 8px 22px;
+  border-bottom: 1px solid var(--line);
+}
+.plan-viewer__bar strong { font-size: 18px; margin-right: auto; }
+.plan-viewer__bar button {
+  display: grid; place-items: center; min-width: 44px; height: 44px;
+  border-radius: 50%; font-size: 24px; line-height: 1;
+}
+.plan-viewer__bar button:last-child { margin-left: 18px; font-size: 16px; }
+.plan-viewer__bar button:disabled { color: #666; cursor: default; }
+.plan-viewer__bar button:enabled:hover { color: var(--hot); background: var(--line-soft); }
+.plan-viewer__bar span { min-width: 54px; color: var(--hot); font: 650 14px var(--mono); }
+.plan-viewer__canvas {
+  aspect-ratio: 1424 / 1036;
+  width: 100%;
+  max-height: var(--room);
+  overflow: auto;
+  overscroll-behavior: contain;
+  container-type: inline-size;
+  outline-offset: -3px;
+  user-select: none;
+}
+.plan-viewer__canvas.is-zoomed { cursor: grab; }
+.plan-viewer__canvas.is-zoomed:active { cursor: grabbing; }
+.plan-viewer .venue-plan { container-type: normal; padding: 0; border: 0; border-radius: 0; }
+.plan-viewer .venue-plan svg { width: 100%; }
 @container (max-width: 620px) {
   .venue-plan__labels { font-size: 54px; }
   .venue-plan__entry { font-size: 46px; }
@@ -220,6 +259,12 @@
 }
 @media (max-width: 600px) {
   #floor .btn { min-height: 42px; padding-inline: 14px; font-size: 13px; gap: 8px; }
+  .plan-viewer { width: min(100vw, max(320px, var(--room) * 1424 / 1036)); border-radius: 0; }
+  .plan-viewer__bar { padding-inline: 14px 4px; }
+  .plan-viewer__bar strong { font-size: 16px; }
+  .plan-viewer__bar button:last-child { margin-left: 6px; }
+  .plan-viewer .venue-plan__labels { font-size: 62px; }
+  .plan-viewer .venue-plan__entry { font-size: 52px; }
 }
 .floorplan-note, .price-note, .timeline-note {
   margin-top: 18px;
