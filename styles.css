@@ -393,6 +393,23 @@ body:has(.menu-open) { overflow: hidden; }
 }
 
 /* 인스타그램 · 공연 사진 · 영상 */
+.ig-feature { display: grid; grid-template-columns: 1fr minmax(0, 1fr); gap: 6vw; align-items: center; }
+.ig-feature .section-head { display: block; margin: 0; }
+.ig-feature .eyebrow { margin-bottom: 14px; }
+.ig-feature .lead { margin: 14px 0 26px; font-size: clamp(16px, 1.35vw, 20px); }
+.ig-switch { display: block; margin-top: 22px; color: var(--ink-2); text-decoration: underline; text-underline-offset: 4px; font-size: 14px; }
+.ig-switch:hover { color: var(--hot); }
+.ig-panel { container-type: inline-size; width: min(100%, 520px); justify-self: center; }
+.ig-panel iframe, .ig-panel .ig-grid { width: 100%; height: calc(66.67cqw + 155px); }
+.ig-panel iframe { display: block; border: 0; border-radius: 12px; background: var(--bg-alt); }
+.ig-panel .ig-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); align-content: center; }
+@media (max-width: 760px) {
+  .ig-feature { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .ig-feature .section-head { width: min(100%, 520px); justify-self: center; }
+  .ig-feature .btn { max-width: 100%; font-size: 14px; padding-inline: 16px; gap: 9px; }
+  .ig-switch { margin-top: 14px; }
+}
+
 .ig-grid, .masonry { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
 .ig-cell, .m-cell { position: relative; display: block; overflow: hidden; aspect-ratio: 1; background: var(--bg-alt); }
 .ig-cell img, .m-cell img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease); }
