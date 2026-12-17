@@ -2,7 +2,7 @@
   "provider": "sanity",
   "projectId": "pjlsf4hg",
   "dataset": "production",
-  "updatedAt": "2026-12-17T05:56:59.928Z",
+  "updatedAt": "2026-12-17T06:52:05.995Z",
   "sources": {
     "settings": "cms",
     "sections": "cms",
@@ -79,7 +79,7 @@
     "peak": "1100000",
     "promo": {
       "enabled": true,
-      "end_date": "2026-11-30",
+      "end_date": "2026-12-31",
       "discount_label": "25% OFF (12월31일 대관 까지)",
       "weekday_sale": "600000",
       "friday_sunday_sale": "750000",
