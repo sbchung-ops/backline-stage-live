@@ -302,6 +302,17 @@ body:has(.menu-open) { overflow: hidden; }
 .venue-shot:hover img { transform: scale(1.055); }
 .venue-shot span { position: absolute; z-index: 1; left: clamp(20px, 2vw, 32px); bottom: 22px; display: flex; align-items: center; gap: 12px; font-weight: 670; }
 .venue-shot:hover span { color: var(--hot); }
+.venue-rate { margin-top: 20px; padding-left: 16px; border-left: 2px solid var(--hot); }
+.venue-rate strong { display: block; margin-bottom: 4px; font-size: clamp(18px, 1.45vw, 23px); letter-spacing: -.03em; }
+.venue-rate p { color: var(--ink-2); font-size: 14px; line-height: 1.65; }
+.venue-guides { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 12px; }
+.venue-guides a { display: inline-flex; align-items: center; gap: 5px; padding-block: 9px; font-size: 15px; color: var(--ink-2); }
+.venue-guides a:is(:hover, :focus-visible) { color: var(--hot); }
+.venue-guides .icon { width: 15px; height: 15px; }
+.venue-info .channels { margin-top: 18px; }
+@media (min-width: 961px) {
+  .venue-intro .venue-shot { height: 100%; aspect-ratio: auto; }
+}
 .venue-actions { display: flex; gap: 10px; margin-top: 25px; }
 .channels { margin-top: clamp(30px, 3.1vw, 56px); border-top: 1px solid var(--line); }
 .channels a { display: flex; gap: 14px; align-items: center; padding-block: 18px; border-bottom: 1px solid var(--line); font-size: clamp(17px,1.35vw,22px); line-height: 1.4; font-weight: 680; letter-spacing: -.03em; }
@@ -842,3 +853,14 @@ dialog::backdrop { background: #000d; }
 .show-card .show-links {margin-top:12px}
 .route-window > img {display:block;max-width:none;max-height:580px}
 .venue-news,.gear-card,.show-links,.policy,.hero__title {overflow-wrap:anywhere}
+
+/* 공연별 라이브 기록 */
+.show-archive { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(40px, 5vw, 84px); }
+.show-archive article { display: flex; flex-direction: column; }
+.show-archive h3 { font-size: clamp(22px, 2vw, 32px); letter-spacing: -.035em; line-height: 1.3; }
+.show-archive .lead { margin-bottom: 24px; }
+.show-archive .channels { margin-top: auto; }
+.show-archive .channels .icon:first-child { width: 16px; color: var(--hot); }
+@media (max-width: 740px) {
+  .show-archive { grid-template-columns: minmax(0, 1fr); }
+}
