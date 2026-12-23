@@ -1,8 +1,18 @@
 {
   "provider": "youtube-atom-feed",
   "playlistId": "PL24svE8CNbW1ji87Ny9HIq1Kz8DU74oJd",
-  "updatedAt": "2026-12-19T05:22:41.519Z",
+  "updatedAt": "2026-12-23T13:57:12.954Z",
   "videos": [
+    {
+      "id": "kLIXeDP2yE4",
+      "title": "[Backline Stage | LOUD] 탈무드 - Symphony of Destruction",
+      "description": "탈무드 〈LOUD〉 | Live at BACKLINE STAGE 2026년 8월 21일, 경희대학교 중앙밴드동아리 탈무드가 여름 단독공연 〈LOUD〉로 백라인 스테이지를 찾았습니다. 45·46기 재학생과 OB가 함께 무대에 올라, 각자의 연주와 사운드로 여름밤을 채웠습니다. 이번 영상에서는 탈무드가 연주한 Megadeth의 ‘Symphony of Destruction’을 만나보실 수 있습니다. BACKLINE STAGE가 그날의 연주와 열기를 화면 너머로 전합니다. Recorded live at BACKLINE STAGE, Seoul. August 21, 2026. — ORIGINAL SONG Symphony of Destruction — Megadeth — PRODUCTION CREDITS 주최·기획 | 경희대학교 중앙밴드동아리 탈무드 장소 | BACKLINE STAGE 촬영 감독 | 이연하 https://www.instagram.com/kite9906/ 촬영 | 김남수 https://www.instagram.com/unndisputed__/ 조명 | 정운화 음향 | 오원석 믹스/마스터링 | 오원석 — FOLLOW BACKLINE STAGE https://www.instagram.com/backline_stage_official/ 탈무드 https://www.instagram.com/khu_talmood/ — CONTACT 공연·대관 문의 홈페이지 https://backline.co.kr/ 카카오톡 채널 http://pf.kakao.com/_UpUKX #탈무드 #경희대학교 #LOUD #Megadeth #메가데스 #SymphonyOfDestruction #BACKLINESTAGE #백라인스테이지 #대학밴드",
+      "url": "https://www.youtube.com/watch?v=kLIXeDP2yE4",
+      "embedUrl": "https://www.youtube.com/embed/kLIXeDP2yE4?rel=0&modestbranding=1",
+      "thumbnail": "https://i4.ytimg.com/vi/kLIXeDP2yE4/hqdefault.jpg",
+      "publishedAt": "2026-12-23T10:12:51+00:00",
+      "channelTitle": "Backline Stage"
+    },
     {
       "id": "hIXrIRqC5D8",
       "title": "[Backline Stage | LOUD] 탈무드 - Enter Sandman",
@@ -71,16 +81,6 @@
       "embedUrl": "https://www.youtube.com/embed/wqpjLR9AeOE?rel=0&modestbranding=1",
       "thumbnail": "https://i4.ytimg.com/vi/wqpjLR9AeOE/hqdefault.jpg",
       "publishedAt": "2026-11-11T09:58:06+00:00",
-      "channelTitle": "Backline Stage"
-    },
-    {
-      "id": "aMnKZT5esS4",
-      "title": "[Backline Stage | LOUD] 탈무드 - The Pilot ᐸ/3",
-      "description": "탈무드 〈LOUD〉 | Live at BACKLINE STAGE 2026년 8월 21일, 경희대학교 중앙밴드동아리 탈무드가 여름 단독공연 〈LOUD〉로 백라인 스테이지를 찾았습니다. 45·46기 재학생과 OB가 함께 무대에 오른 이번 공연에서 탈무드 OB는 ONE OK ROCK의 ‘The Pilot ᐸ/3’를 연주했습니다. 그날 백라인 스테이지에서 담은 라이브를 만나보세요. Recorded live at BACKLINE STAGE, Seoul. August 21, 2026. — PRODUCTION CREDITS 주최·기획 | 경희대학교 중앙밴드동아리 탈무드 장소 | BACKLINE STAGE 촬영 감독 | 이연하 https://www.instagram.com/kite9906/ 촬영 | 김남수 https://www.instagram.com/unndisputed__/ 조명 | 정운화 음향 | 오원석 믹스/마스터링 | 오원석 — FOLLOW BACKLINE STAGE https://www.instagram.com/backline_stage_official/ 탈무드 https://www.instagram.com/khu_talmood/ — CONTACT 공연·대관 문의 홈페이지 https://backline.co.kr/ 카카오톡 채널 http://pf.kakao.com/_UpUKX #탈무드 #경희대학교 #LOUD #ONEOKROCK #원오크록 #ThePilot #BACKLINESTAGE #백라인스테이지 #대학밴드",
-      "url": "https://www.youtube.com/watch?v=aMnKZT5esS4",
-      "embedUrl": "https://www.youtube.com/embed/aMnKZT5esS4?rel=0&modestbranding=1",
-      "thumbnail": "https://i2.ytimg.com/vi/aMnKZT5esS4/hqdefault.jpg",
-      "publishedAt": "2026-11-04T09:58:07+00:00",
       "channelTitle": "Backline Stage"
     }
   ]
