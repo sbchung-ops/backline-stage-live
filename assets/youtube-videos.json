@@ -1,8 +1,18 @@
 {
   "provider": "youtube-atom-feed",
   "playlistId": "PL24svE8CNbW1ji87Ny9HIq1Kz8DU74oJd",
-  "updatedAt": "2026-12-26T13:19:14.086Z",
+  "updatedAt": "2026-12-30T23:56:41.625Z",
   "videos": [
+    {
+      "id": "6igZLAC0s-E",
+      "title": "[Backline Stage | LOUD] 탈무드 - Welcome to the Jungle & Sweet Child O’ Mine",
+      "description": "탈무드 〈LOUD〉 | Live at BACKLINE STAGE 2026년 8월 21일, 경희대학교 중앙밴드동아리 탈무드가 여름 단독공연 〈LOUD〉로 백라인 스테이지를 찾았습니다. 45·46기 재학생과 OB가 함께 무대에 올라, 각자의 연주와 사운드로 여름밤을 채웠습니다. 이번 영상에서는 탈무드가 연주한 Guns N’ Roses의 ‘Welcome to the Jungle’과 ‘Sweet Child O’ Mine’을 만나보실 수 있습니다. BACKLINE STAGE가 그날의 연주와 열기를 화면 너머로 전합니다. Recorded live at BACKLINE STAGE, Seoul. August 21, 2026. — ORIGINAL SONGS Welcome to the Jungle — Guns N’ Roses Sweet Child O’ Mine — Guns N’ Roses — PRODUCTION CREDITS 주최·기획 | 경희대학교 중앙밴드동아리 탈무드 장소 | BACKLINE STAGE 촬영 감독 | 이연하 https://www.instagram.com/kite9906/ 촬영 | 김남수 https://www.instagram.com/unndisputed__/ 조명 | 정운화 음향 | 오원석 믹스/마스터링 | 오원석 — FOLLOW BACKLINE STAGE https://www.instagram.com/backline_stage_official/ 탈무드 https://www.instagram.com/khu_talmood/ — CONTACT 공연·대관 문의 홈페이지 https://backline.co.kr/ 카카오톡 채널 http://pf.kakao.com/_UpUKX #탈무드 #경희대학교 #LOUD #GunsNRoses #건즈앤로지스 #WelcomeToTheJungle #SweetChildOMine #BACKLINESTAGE #백라인스테이지 #대학밴드",
+      "url": "https://www.youtube.com/watch?v=6igZLAC0s-E",
+      "embedUrl": "https://www.youtube.com/embed/6igZLAC0s-E?rel=0&modestbranding=1",
+      "thumbnail": "https://i3.ytimg.com/vi/6igZLAC0s-E/hqdefault.jpg",
+      "publishedAt": "2026-12-30T13:32:42+00:00",
+      "channelTitle": "Backline Stage"
+    },
     {
       "id": "kLIXeDP2yE4",
       "title": "[Backline Stage | LOUD] 탈무드 - Symphony of Destruction",
@@ -71,16 +81,6 @@
       "embedUrl": "https://www.youtube.com/embed/ko-kT25k9Bs?rel=0&modestbranding=1",
       "thumbnail": "https://i4.ytimg.com/vi/ko-kT25k9Bs/hqdefault.jpg",
       "publishedAt": "2026-11-18T10:58:14+00:00",
-      "channelTitle": "Backline Stage"
-    },
-    {
-      "id": "wqpjLR9AeOE",
-      "title": "[Backline Stage | LOUD] 탈무드 - 토마토 살인사건",
-      "description": "탈무드 〈LOUD〉 | Live at BACKLINE STAGE 2026년 8월 21일, 경희대학교 중앙밴드동아리 탈무드가 여름 단독공연 〈LOUD〉로 백라인 스테이지를 찾았습니다. 45·46기 재학생과 OB가 함께 무대에 올랐습니다. 이번 영상에서는 탈무드 OB가 연주한 데카당의 ‘토마토 살인사건’을 만나보실 수 있습니다. Recorded live at BACKLINE STAGE, Seoul. August 21, 2026. — PRODUCTION CREDITS 주최·기획 | 경희대학교 중앙밴드동아리 탈무드 장소 | BACKLINE STAGE 촬영 감독 | 이연하 https://www.instagram.com/kite9906/ 촬영 | 김남수 https://www.instagram.com/unndisputed__/ 조명 | 정운화 음향 | 오원석 믹스/마스터링 | 오원석 — FOLLOW BACKLINE STAGE https://www.instagram.com/backline_stage_official/ 탈무드 https://www.instagram.com/khu_talmood/ — CONTACT 공연·대관 문의 홈페이지 https://backline.co.kr/ 카카오톡 채널 http://pf.kakao.com/_UpUKX #탈무드 #경희대학교 #LOUD #데카당 #토마토살인사건 #BACKLINESTAGE #백라인스테이지 #대학밴드",
-      "url": "https://www.youtube.com/watch?v=wqpjLR9AeOE",
-      "embedUrl": "https://www.youtube.com/embed/wqpjLR9AeOE?rel=0&modestbranding=1",
-      "thumbnail": "https://i4.ytimg.com/vi/wqpjLR9AeOE/hqdefault.jpg",
-      "publishedAt": "2026-11-11T09:58:06+00:00",
       "channelTitle": "Backline Stage"
     }
   ]
